@@ -1,0 +1,8 @@
+# Compiled binaries
+*.exe
+*.o
+*.obj
+
+# System files
+.DS_Store
+Thumbs.db
